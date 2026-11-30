@@ -731,9 +731,9 @@
 
 
   
-    <article id="post-gpt_codex" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+    <article id="post-chat_gpt" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
   <div class="article-meta">
-    <a href="/%E9%80%9F%E5%90%88AI/gpt_codex/" class="article-date">
+    <a href="/%E9%80%9F%E5%90%88AI/chat_gpt/" class="article-date">
   <time class="dt-published" datetime="2026-11-04T08:19:58.000Z" itemprop="datePublished">2026-11-04</time>
 </a>
     
@@ -749,7 +749,7 @@
         
   
     <h1 itemprop="name">
-      <a class="p-name article-title" href="/%E9%80%9F%E5%90%88AI/gpt_codex/">GPT Codex 使用教程</a>
+      <a class="p-name article-title" href="/%E9%80%9F%E5%90%88AI/chat_gpt/">ChatGPT 使用教程</a>
     </h1>
   
 
@@ -757,7 +757,110 @@
     
     <div class="e-content article-entry" itemprop="articleBody">
       
-        <p>Codex 是 OpenAI 出的命令行 AI 编程助手，用法和 Claude Code 很像：在项目文件夹里启动它，用中文说需求，它会读代码、改文件、跑命令。</p>
+        <p>ChatGPT 是 OpenAI 的桌面版应用，装好后可以直接对话，日常办公、写作、处理文件都能用。</p>
+<p>本文的做法是：先在 suhub 充值并拿到密钥，再用 CC Switch 把请求转到 suhub。</p>
+<p>本文以 Windows 为例，一共 6 步：装 CC Switch、装 ChatGPT、充值、创建密钥、添加供应商、打开 ChatGPT 确认。</p>
+<h2 id="一、安装"><a href="#一、安装" class="headerlink" title="一、安装"></a>一、安装</h2><h3 id="1、安装-CC-Switch"><a href="#1、安装-CC-Switch" class="headerlink" title="1、安装 CC Switch"></a>1、安装 CC Switch</h3><p>CC Switch 是一个管理工具，用来保存和切换你的 API 密钥与接口地址，省得手动改配置文件。</p>
+<p>下载地址：<a target="_blank" rel="noopener" href="https://ccswitch.io/zh/download">https://ccswitch.io/zh/download</a></p>
+<p>如果已经装过，可以跳过这一步。</p>
+<h3 id="2、安装-ChatGPT"><a href="#2、安装-ChatGPT" class="headerlink" title="2、安装 ChatGPT"></a>2、安装 ChatGPT</h3><p>下载地址：<a target="_blank" rel="noopener" href="https://openai.com/chatgpt/download/">https://openai.com/chatgpt/download/</a> ，选择 Windows 版本，下载后双击安装即可。也可以在 Microsoft Store 里搜索 ChatGPT 安装。</p>
+<p>装好先不用打开，等后面配置完再打开。</p>
+<h2 id="二、充值和密钥"><a href="#二、充值和密钥" class="headerlink" title="二、充值和密钥"></a>二、充值和密钥</h2><h3 id="3、充值"><a href="#3、充值" class="headerlink" title="3、充值"></a>3、充值</h3><p>使用前必须先充值，否则没有额度可用。</p>
+<ol>
+<li>打开 <a target="_blank" rel="noopener" href="https://suhub.work/">https://suhub.work</a> 并登录</li>
+<li>左侧菜单点“充值”</li>
+<li>选一个金额</li>
+<li>核对页面上的“实付金额”，再点“确认支付”</li>
+</ol>
+<p>注意：支付时会另外收取 3.4% 的手续费。站内金额的 $ 是港元，1 港元约等于 0.85 元人民币，具体汇率以页面显示为准。</p>
+<h3 id="4、创建-API-密钥"><a href="#4、创建-API-密钥" class="headerlink" title="4、创建 API 密钥"></a>4、创建 API 密钥</h3><ol>
+<li>左侧菜单点“API 密钥”，再点右上角的“创建密钥”</li>
+<li>在弹出的窗口里填写：<ul>
+<li>名称：随便取，比如 gpt</li>
+<li>厂商：选 OpenAI</li>
+<li>分组：点开下拉框，选 GPT 相关的分组。</li>
+<li>其余的“USD 额度限制”“速率限制”“密钥有效期”不用动，额度限制填 0 表示不限制</li>
+</ul>
+</li>
+<li>点“创建”</li>
+<li>回到密钥列表，点密钥右边的复制图标，把密钥复制下来</li>
+</ol>
+<p>密钥以 <code>sk-</code> 开头，相当于你的密码，不要发给别人。</p>
+<h2 id="三、配置"><a href="#三、配置" class="headerlink" title="三、配置"></a>三、配置</h2><h3 id="5、在-CC-Switch-里添加供应商"><a href="#5、在-CC-Switch-里添加供应商" class="headerlink" title="5、在 CC Switch 里添加供应商"></a>5、在 CC Switch 里添加供应商</h3><ol>
+<li>打开 CC Switch，顶部选择 <strong>Codex</strong></li>
+<li>点右上角橙色的“添加供应商”</li>
+<li>在列表最上面选“自定义配置”（手动填写请求地址和 API Key）</li>
+<li>填写以下内容：<ul>
+<li>名称：随便取，比如 suhub</li>
+<li>API Key：粘贴刚才复制的密钥</li>
+<li>请求地址：<code>https://suhub.work</code></li>
+<li>默认模型：先获取模型列表，再随意选一个模型</li>
+</ul>
+</li>
+<li>保存，然后点击“启用”，列表里显示“使用中”就行了</li>
+</ol>
+<p>CC Switch 会自动把设置写到 <code>C:\Users\你的用户名\.codex\config.toml</code>。ChatGPT 桌面端和命令行读的是同一份配置。你也可以不用 CC Switch，自己编辑这个文件，内容如下，效果一样：</p>
+<figure class="highlight toml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line"><span class="attr">model_provider</span> = <span class="string">&quot;custom&quot;</span></span><br><span class="line"><span class="attr">model</span> = <span class="string">&quot;换成你选的模型名&quot;</span></span><br><span class="line"></span><br><span class="line"><span class="section">[model_providers.custom]</span></span><br><span class="line"><span class="attr">name</span> = <span class="string">&quot;suhub&quot;</span></span><br><span class="line"><span class="attr">base_url</span> = <span class="string">&quot;https://suhub.work&quot;</span></span><br><span class="line"><span class="attr">wire_api</span> = <span class="string">&quot;responses&quot;</span></span><br><span class="line"><span class="attr">requires_openai_auth</span> = <span class="literal">false</span></span><br><span class="line"><span class="attr">experimental_bearer_token</span> = <span class="string">&quot;换成你的密钥&quot;</span></span><br></pre></td></tr></table></figure>
+
+<p>几点说明：</p>
+<ul>
+<li><code>wire_api = &quot;responses&quot;</code> 表示用 OpenAI 的 Responses 接口，供应商需要支持它</li>
+<li>这个文件里有你的密钥，不要上传到 Git，也不要发给别人</li>
+<li>切换供应商之后，要完全退出 ChatGPT 再重新打开才会生效</li>
+</ul>
+<h2 id="四、使用"><a href="#四、使用" class="headerlink" title="四、使用"></a>四、使用</h2><h3 id="6、打开-ChatGPT-确认"><a href="#6、打开-ChatGPT-确认" class="headerlink" title="6、打开 ChatGPT 确认"></a>6、打开 ChatGPT 确认</h3><ol>
+<li>打开 ChatGPT，看左下角，显示“Sub2API”，说明已经走 suhub 通道</li>
+<li>看输入框右下角，是否存在对应的模型名称</li>
+<li>随便发一句话，能正常回复就成功了</li>
+</ol>
+<p>如果状态不对，右键任务栏右下角的 ChatGPT 图标，选“退出”，再重新打开。只关掉窗口不算退出。</p>
+<h2 id="五、常见问题"><a href="#五、常见问题" class="headerlink" title="五、常见问题"></a>五、常见问题</h2><p><strong>提示 401、未登录或密钥无效</strong><br>先确认 CC Switch 里的供应商显示“使用中”，再检查 <code>config.toml</code> 里的密钥是否完整，以及它是不是 GPT 分组的密钥。然后完全退出 ChatGPT，重新打开再试。</p>
+<p><strong>提示 404 或接口不支持</strong><br>检查 <code>base_url</code> 是否正确，有的供应商需要在地址末尾加 <code>/v1</code>。同时确认供应商支持 Responses 接口。</p>
+<p><strong>提示余额不足或模型不可用</strong><br>去 <a target="_blank" rel="noopener" href="https://suhub.work/">https://suhub.work</a> 看一下余额，并确认选的模型在该供应商下可用。</p>
+<p><strong>想换模型</strong><br>回到 CC Switch，点供应商右边的铅笔图标，重新选模型后保存。保存后完全退出并重新打开 ChatGPT，下一次发消息就会用新模型。</p>
+
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://milan-qiu.github.io/%E9%80%9F%E5%90%88AI/chat_gpt/" data-id="cuidyW6AlbnKnl1G0xTnbdRMo" data-title="ChatGPT 使用教程" class="article-share-link"><span class="fa fa-share">分享</span></a>
+      
+      
+      
+    </footer>
+  </div>
+  
+</article>
+
+
+
+  
+    <article id="post-codex_cli" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+  <div class="article-meta">
+    <a href="/%E9%80%9F%E5%90%88AI/codex_cli/" class="article-date">
+  <time class="dt-published" datetime="2026-11-04T08:19:58.000Z" itemprop="datePublished">2026-11-04</time>
+</a>
+    
+  <div class="article-category">
+    <a class="article-category-link" href="/categories/%E9%80%9F%E5%90%88AI/">速合AI</a>
+  </div>
+
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 itemprop="name">
+      <a class="p-name article-title" href="/%E9%80%9F%E5%90%88AI/codex_cli/">Codex CLI 使用教程</a>
+    </h1>
+  
+
+      </header>
+    
+    <div class="e-content article-entry" itemprop="articleBody">
+      
+        <p>Codex CLI 是 OpenAI 出的命令行 AI 编程助手，用法和 Claude Code 很像：在项目文件夹里启动它，用中文说需求，它会读代码、改文件、跑命令。</p>
 <p>本文以 Windows 为例，一共 7 步：装环境、装 CC Switch、装 Codex、准备密钥、配置、使用、了解常用操作。</p>
 <h2 id="一、安装"><a href="#一、安装" class="headerlink" title="一、安装"></a>一、安装</h2><h3 id="1、安装-Node-js-和-Git"><a href="#1、安装-Node-js-和-Git" class="headerlink" title="1、安装 Node.js 和 Git"></a>1、安装 Node.js 和 Git</h3><ul>
 <li>Node.js：<a target="_blank" rel="noopener" href="https://nodejs.org/">https://nodejs.org</a> ，下载 LTS 版本，一路点“下一步”即可。Codex 对 Node 版本有最低要求，建议直接装最新的 LTS</li>
@@ -898,7 +1001,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://milan-qiu.github.io/%E9%80%9F%E5%90%88AI/gpt_codex/" data-id="cuidPNJwlsE1vJ-uWEUm3oBQW" data-title="GPT Codex 使用教程" class="article-share-link"><span class="fa fa-share">分享</span></a>
+      <a data-url="https://milan-qiu.github.io/%E9%80%9F%E5%90%88AI/codex_cli/" data-id="cuidrdyTMU4iwQ9z82B1lztn6" data-title="Codex CLI 使用教程" class="article-share-link"><span class="fa fa-share">分享</span></a>
       
       
       
