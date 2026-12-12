@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  
+  
+  <title>OpenAI GPT 模型家族全解析 | Milan知识库</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="GPT 是 OpenAI 公司出的 AI。ChatGPT、Codex CLI 背后用的都是它。 现在的主力是 GPT-6 系列，分成 Luna、Terra、Sol、Astra 四个档位。越往后越聪明，也越贵、越慢。 先说结论：不知道选哪个，就选 Sol。 本文信息截至 2026 年 12 月。模型更新很快，实际能用哪些，以 CC Switch 里“获取模型列表”显示的为准。 一、先看懂名字模型的名">
+<meta property="og:type" content="article">
+<meta property="og:title" content="OpenAI GPT 模型家族全解析">
+<meta property="og:url" content="https://milan-qiu.github.io/%E9%80%9F%E5%90%88AI/openai_models/index.html">
+<meta property="og:site_name" content="Milan知识库">
+<meta property="og:description" content="GPT 是 OpenAI 公司出的 AI。ChatGPT、Codex CLI 背后用的都是它。 现在的主力是 GPT-6 系列，分成 Luna、Terra、Sol、Astra 四个档位。越往后越聪明，也越贵、越慢。 先说结论：不知道选哪个，就选 Sol。 本文信息截至 2026 年 12 月。模型更新很快，实际能用哪些，以 CC Switch 里“获取模型列表”显示的为准。 一、先看懂名字模型的名">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-12-12T08:19:58.000Z">
+<meta property="article:modified_time" content="2026-12-12T14:52:50.677Z">
+<meta property="article:author" content="Milan">
+<meta name="twitter:card" content="summary">
+  
+    <link rel="alternate" href="/atom.xml" title="Milan知识库" type="application/atom+xml">
+  
+  
+    <link rel="shortcut icon" href="/favicon.png">
+  
+  
+  
+<link rel="stylesheet" href="/css/style.css">
+
+  
+    
+<link rel="stylesheet" href="/fancybox/jquery.fancybox.min.css">
+
+  
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css">
+
+<meta name="generator" content="Hexo 8.1.2"></head>
+
+<body>
+  <div id="container">
+    <div id="wrap">
+      <!-- <header id="header">
+  <div id="banner"></div>
+  <div id="header-outer" class="outer">
+    <div id="header-title" class="inner">
+      <h1 id="logo-wrap">
+        <a href="/" id="logo">
+          Milan知识库
+        </a>
+      </h1>
+      
+    </div>
+
+    <div id="header-inner" class="inner">
+      <nav id="main-nav">
+        <a id="main-nav-toggle" class="nav-icon"><span class="fa fa-bars"></span></a>
+        
+          <a class="main-nav-link" href="/">
+            Home
+          </a>
+          
+          <a class="main-nav-link" href="/archives">
+            Archives
+          </a>
+          
+      </nav>
+      <nav id="sub-nav">
+        
+                
+                  <a class="nav-icon" href="/atom.xml" title="RSS 订阅"><span
+                      class="fa fa-rss"></span></a>
+                  
+                    <a class="nav-icon nav-search-btn" title="搜索"><span
+                        class="fa fa-search"></span></a>
+      </nav>
+      <div id="search-form-wrap">
+        <form action="//google.com/search" method="get" accept-charset="UTF-8" class="search-form"><input type="search" name="q" class="search-form-input" placeholder="搜索"><button type="submit" class="search-form-submit">&#xF002;</button><input type="hidden" name="sitesearch" value="https://milan-qiu.github.io"></form>
+      </div>
+    </div>
+
+
+  </div>
+</header> -->
+      <div class="outer">
+        <section id="main"><article id="post-openai_models" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+  <div class="article-meta">
+    <a href="/%E9%80%9F%E5%90%88AI/openai_models/" class="article-date">
+  <time class="dt-published" datetime="2026-12-12T08:19:58.000Z" itemprop="datePublished">2026-12-12</time>
+</a>
+    
+  <div class="article-category">
+    <a class="article-category-link" href="/categories/%E9%80%9F%E5%90%88AI/">速合AI</a>
+  </div>
+
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 class="p-name article-title" itemprop="headline name">
+      OpenAI GPT 模型家族全解析
+    </h1>
+  
+
+      </header>
+    
+    <div class="e-content article-entry" itemprop="articleBody">
+      
+        <p>GPT 是 OpenAI 公司出的 AI。ChatGPT、Codex CLI 背后用的都是它。</p>
+<p>现在的主力是 GPT-6 系列，分成 Luna、Terra、Sol、Astra 四个档位。越往后越聪明，也越贵、越慢。</p>
+<p>先说结论：不知道选哪个，就选 Sol。</p>
+<p>本文信息截至 2026 年 12 月。模型更新很快，实际能用哪些，以 CC Switch 里“获取模型列表”显示的为准。</p>
+<h2 id="一、先看懂名字"><a href="#一、先看懂名字" class="headerlink" title="一、先看懂名字"></a>一、先看懂名字</h2><p>模型的名字由两部分组成，比如“GPT-6.1 Terra”：</p>
+<ul>
+<li><strong>6.1</strong> 是版本号，数字越大越新</li>
+<li><strong>Terra</strong> 是档位，表示这个模型有多聪明</li>
+</ul>
+<p>四个档位的名字是拉丁文，可以这么记，一个比一个大：</p>
+<table>
+<thead>
+<tr>
+<th>档位</th>
+<th>意思</th>
+<th>一句话</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Luna</td>
+<td>月亮</td>
+<td>最快最便宜，干简单的活</td>
+</tr>
+<tr>
+<td>Terra</td>
+<td>地球</td>
+<td>日常办公够用，速度快</td>
+</tr>
+<tr>
+<td>Sol</td>
+<td>太阳</td>
+<td>主力，写代码和复杂的活交给它</td>
+</tr>
+<tr>
+<td>Astra</td>
+<td>星辰</td>
+<td>最聪明，专门啃最难的任务</td>
+</tr>
+</tbody></table>
+<p>注意：四个档位的版本号不是一起更新的。现在最新的是 GPT-6.3 Astra、GPT-6.2 Sol、GPT-6.1 Terra、GPT-6 Luna。Luna 的数字最小，不代表它过时了。版本号只在同一个档位里比才有意义。</p>
+<h2 id="二、现在的四个模型"><a href="#二、现在的四个模型" class="headerlink" title="二、现在的四个模型"></a>二、现在的四个模型</h2><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>聪明程度</th>
+<th>速度</th>
+<th>输入价格</th>
+<th>输出价格</th>
+<th>适合做什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>GPT-6.3 Astra</td>
+<td>最强</td>
+<td>最慢</td>
+<td>$8</td>
+<td>$40</td>
+<td>最难的问题、牵扯很多地方的大任务</td>
+</tr>
+<tr>
+<td>GPT-6.2 Sol</td>
+<td>很强</td>
+<td>中等</td>
+<td>$2</td>
+<td>$10</td>
+<td>写代码、改项目、多步骤的任务</td>
+</tr>
+<tr>
+<td>GPT-6.1 Terra</td>
+<td>较强</td>
+<td>快</td>
+<td>$1</td>
+<td>$5</td>
+<td>写作、日常办公、看图片和截图</td>
+</tr>
+<tr>
+<td>GPT-6 Luna</td>
+<td>够用</td>
+<td>最快</td>
+<td>$0.10</td>
+<td>$0.50</td>
+<td>简单问答、大批量重复的小任务</td>
+</tr>
+</tbody></table>
+<p>几点说明：</p>
+<ul>
+<li>价格是官方价，单位是“美元 &#x2F; 每 100 万 token”。token 是什么，后面第四节会讲</li>
+<li>四个模型一次都能读大约 105 万 token 的内容，几十万字的资料可以直接丢给它；一次最多能写 12.8 万 token</li>
+<li>Sol、Terra、Luna 在单次输入特别长（约 27 万 token 以上）时会加价</li>
+</ul>
+<h2 id="三、怎么选"><a href="#三、怎么选" class="headerlink" title="三、怎么选"></a>三、怎么选</h2><p>按你要做的事来挑：</p>
+<table>
+<thead>
+<tr>
+<th>你要做的事</th>
+<th>选哪个</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>简单问答、翻译、分类、批量处理</td>
+<td>GPT-6 Luna</td>
+</tr>
+<tr>
+<td>写文章、写邮件、做方案、让它看图看截图</td>
+<td>GPT-6.1 Terra</td>
+</tr>
+<tr>
+<td>写代码、查 bug、用 Codex 改项目</td>
+<td>GPT-6.2 Sol</td>
+</tr>
+<tr>
+<td>Sol 试了几次都搞不定，或者任务又大又复杂</td>
+<td>GPT-6.3 Astra</td>
+</tr>
+</tbody></table>
+<p>想省钱的话，记住一个办法：先用便宜的，结果不满意再往上升一档。Luna 的价格只有 Sol 的二十分之一，简单的事交给它很划算。</p>
+<h2 id="四、价格怎么算"><a href="#四、价格怎么算" class="headerlink" title="四、价格怎么算"></a>四、价格怎么算</h2><p>AI 不按“次”收费，按 token 收费。token 是 AI 计算字数的单位，粗略地说，一个汉字大约算 1 到 2 个 token。</p>
+<p>费用分两部分：</p>
+<ul>
+<li><strong>输入</strong>：你发给它的内容，包括它读的文件，以及这次对话里之前的聊天记录</li>
+<li><strong>输出</strong>：它回复你的内容</li>
+</ul>
+<p>输出比输入贵 5 倍。</p>
+<p>举个例子，用 GPT-6.2 Sol 问一个问题，输入 2000 token，输出 1000 token：</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">输入：2000 ÷ 1000000 × 2  = 0.004 美元</span><br><span class="line">输出：1000 ÷ 1000000 × 10 = 0.01  美元</span><br><span class="line">合计：0.014 美元，不到 2 美分</span><br></pre></td></tr></table></figure>
+
+<p>两个省钱的小技巧：</p>
+<ul>
+<li>对话越长，每次带上的聊天记录越多，输入就越贵。换新话题时开一个新对话，在 Codex 里输入 <code>/new</code> 即可</li>
+<li>不要一上来就把整个文件夹丢给它，需要哪个文件再让它读哪个</li>
+</ul>
+<p>以上是官方价。实际扣费以 <a target="_blank" rel="noopener" href="https://suhub.work/">https://suhub.work</a> 站内显示为准。</p>
+<h2 id="五、老型号还能用吗"><a href="#五、老型号还能用吗" class="headerlink" title="五、老型号还能用吗"></a>五、老型号还能用吗</h2><p>能用，但没必要。新款更聪明，价格一般持平或者更低。模型列表里可能还会看到这些：</p>
+<ul>
+<li>同档位的上一版：GPT-6 Astra、GPT-6.2 Astra、GPT-6.1 Sol</li>
+<li>上一代 GPT-5 系列：GPT-5.6 Sol、GPT-5.6 Terra、GPT-5.5、GPT-5.4（以及它的 mini、nano 版）</li>
+</ul>
+<p>比如老的 GPT-6 Astra 官方价是 $10 &#x2F; $50，新的 GPT-6.3 Astra 反而降到了 $8 &#x2F; $40。</p>
+<p>在模型列表里看到同一个档位有好几个版本时，选版本号最大的就行。</p>
+<h2 id="六、常见问题"><a href="#六、常见问题" class="headerlink" title="六、常见问题"></a>六、常见问题</h2><p><strong>Luna 是 6，Astra 是 6.3，Luna 是不是过时了</strong><br>不是。每个档位各自更新，GPT-6 Luna 就是 Luna 这一档目前最新的。先看档位，再看版本号。</p>
+<p><strong>Astra 最强，为什么不全用它</strong><br>因为贵，也慢。它的价格是 Sol 的 4 倍、Luna 的 80 倍。大部分事情 Sol 就能做好，用 Astra 是多花钱。</p>
+<p><strong>CC Switch 里“默认模型”怎么选</strong><br>先点“获取模型列表”。列表里的名字一般长这样：<code>gpt-6.3-astra</code>、<code>gpt-6.2-sol</code>、<code>gpt-6.1-terra</code>、<code>gpt-6-luna</code>。不知道选哪个，就选带 <code>sol</code> 的、版本号最大的那个。</p>
+<p><strong>怎么知道现在用的是哪个模型</strong><br>在 Codex 里输入 <code>/status</code> 可以查看，输入 <code>/model</code> 可以切换。ChatGPT 桌面端看输入框右下角的模型名称。</p>
+<p><strong>提示模型不可用</strong><br>说明你的密钥所在分组里没有这个模型。回到 CC Switch 重新点“获取模型列表”，从列表里选一个。</p>
+
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://milan-qiu.github.io/%E9%80%9F%E5%90%88AI/openai_models/" data-id="cuidVQ0pFdRiepqdJjkI89NSW" data-title="OpenAI GPT 模型家族全解析" class="article-share-link"><span class="fa fa-share">分享</span></a>
+      
+      
+      
+    </footer>
+  </div>
+  
+    
+<nav id="article-nav">
+  
+    <a href="/%E9%80%9F%E5%90%88AI/claude_models/" id="article-nav-newer" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">前一篇</strong>
+      <div class="article-nav-title">
+        
+          Anthropic Claude 模型家族全解析
+        
+      </div>
+    </a>
+  
+  
+    <a href="/%E7%B1%B3%E7%B2%92%E6%96%87%E6%A1%88/mili_pay_agreement/" id="article-nav-older" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">后一篇</strong>
+      <div class="article-nav-title">米粒文案-支付协议</div>
+    </a>
+  
+</nav>
+
+  
+</article>
+
+
+</section>
+        
+          <aside id="sidebar">
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">分类</h3>
+    <div class="widget">
+      <ul class="category-list"><li class="category-list-item"><a class="category-list-link" href="/categories/%E5%85%AB%E5%AD%97%E6%81%8B/">八字恋</a></li><li class="category-list-item"><a class="category-list-link" href="/categories/%E7%B1%B3%E7%B2%92%E6%96%87%E6%A1%88/">米粒文案</a></li><li class="category-list-item"><a class="category-list-link" href="/categories/%E9%80%9F%E5%90%88AI/">速合AI</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+
+  
+    
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">归档</h3>
+    <div class="widget">
+      <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/12/">十二月 2026</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/11/">十一月 2026</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">最新文章</h3>
+    <div class="widget">
+      <ul>
+        
+          <li>
+            <a href="/%E9%80%9F%E5%90%88AI/claude_models/">Anthropic Claude 模型家族全解析</a>
+          </li>
+        
+          <li>
+            <a href="/%E9%80%9F%E5%90%88AI/openai_models/">OpenAI GPT 模型家族全解析</a>
+          </li>
+        
+          <li>
+            <a href="/%E7%B1%B3%E7%B2%92%E6%96%87%E6%A1%88/mili_pay_agreement/">米粒文案-支付协议</a>
+          </li>
+        
+          <li>
+            <a href="/%E7%B1%B3%E7%B2%92%E6%96%87%E6%A1%88/mili_privacy_policy/">米粒文案-隐私政策</a>
+          </li>
+        
+          <li>
+            <a href="/%E7%B1%B3%E7%B2%92%E6%96%87%E6%A1%88/mili_children/">米粒文案-儿童隐私保护声明</a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+
+  
+</aside>
+        
+      </div>
+      <!-- <footer id="footer">
+  
+  <div class="outer">
+    <div id="footer-info" class="inner">
+      
+      &copy; 2026 Milan<br>
+      Powered by <a href="https://hexo.io/" target="_blank">Hexo</a>
+    </div>
+  </div>
+</footer> -->
+    </div>
+    <nav id="mobile-nav">
+  
+    <a href="/" class="mobile-nav-link">Home</a>
+  
+    <a href="/archives" class="mobile-nav-link">Archives</a>
+  
+</nav>
+    
+
+
+<script src="/js/jquery-3.6.4.min.js"></script>
+
+
+
+  
+<script src="/fancybox/jquery.fancybox.min.js"></script>
+
+
+
+
+<script src="/js/script.js"></script>
+
+
+
+
+
+  </div>
+</body>
+</html>

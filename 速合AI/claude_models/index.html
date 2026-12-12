@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  
+  
+  <title>Anthropic Claude 模型家族全解析 | Milan知识库</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="Claude 是 Anthropic 公司出的 AI。Claude Code、Claude Desktop 背后用的都是它。 Claude 不是只有一个模型，而是一家子：Haiku、Sonnet、Opus、Fable 四个档位。越往后越聪明，也越贵、越慢。 先说结论：不知道选哪个，就选 Opus。 本文信息截至 2026 年 12 月。模型更新很快，实际能用哪些，以 CC Switch 里“获取模">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Anthropic Claude 模型家族全解析">
+<meta property="og:url" content="https://milan-qiu.github.io/%E9%80%9F%E5%90%88AI/claude_models/index.html">
+<meta property="og:site_name" content="Milan知识库">
+<meta property="og:description" content="Claude 是 Anthropic 公司出的 AI。Claude Code、Claude Desktop 背后用的都是它。 Claude 不是只有一个模型，而是一家子：Haiku、Sonnet、Opus、Fable 四个档位。越往后越聪明，也越贵、越慢。 先说结论：不知道选哪个，就选 Opus。 本文信息截至 2026 年 12 月。模型更新很快，实际能用哪些，以 CC Switch 里“获取模">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-12-12T08:19:58.000Z">
+<meta property="article:modified_time" content="2026-12-12T14:46:01.065Z">
+<meta property="article:author" content="Milan">
+<meta name="twitter:card" content="summary">
+  
+    <link rel="alternate" href="/atom.xml" title="Milan知识库" type="application/atom+xml">
+  
+  
+    <link rel="shortcut icon" href="/favicon.png">
+  
+  
+  
+<link rel="stylesheet" href="/css/style.css">
+
+  
+    
+<link rel="stylesheet" href="/fancybox/jquery.fancybox.min.css">
+
+  
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css">
+
+<meta name="generator" content="Hexo 8.1.2"></head>
+
+<body>
+  <div id="container">
+    <div id="wrap">
+      <!-- <header id="header">
+  <div id="banner"></div>
+  <div id="header-outer" class="outer">
+    <div id="header-title" class="inner">
+      <h1 id="logo-wrap">
+        <a href="/" id="logo">
+          Milan知识库
+        </a>
+      </h1>
+      
+    </div>
+
+    <div id="header-inner" class="inner">
+      <nav id="main-nav">
+        <a id="main-nav-toggle" class="nav-icon"><span class="fa fa-bars"></span></a>
+        
+          <a class="main-nav-link" href="/">
+            Home
+          </a>
+          
+          <a class="main-nav-link" href="/archives">
+            Archives
+          </a>
+          
+      </nav>
+      <nav id="sub-nav">
+        
+                
+                  <a class="nav-icon" href="/atom.xml" title="RSS 订阅"><span
+                      class="fa fa-rss"></span></a>
+                  
+                    <a class="nav-icon nav-search-btn" title="搜索"><span
+                        class="fa fa-search"></span></a>
+      </nav>
+      <div id="search-form-wrap">
+        <form action="//google.com/search" method="get" accept-charset="UTF-8" class="search-form"><input type="search" name="q" class="search-form-input" placeholder="搜索"><button type="submit" class="search-form-submit">&#xF002;</button><input type="hidden" name="sitesearch" value="https://milan-qiu.github.io"></form>
+      </div>
+    </div>
+
+
+  </div>
+</header> -->
+      <div class="outer">
+        <section id="main"><article id="post-claude_models" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+  <div class="article-meta">
+    <a href="/%E9%80%9F%E5%90%88AI/claude_models/" class="article-date">
+  <time class="dt-published" datetime="2026-12-12T08:19:58.000Z" itemprop="datePublished">2026-12-12</time>
+</a>
+    
+  <div class="article-category">
+    <a class="article-category-link" href="/categories/%E9%80%9F%E5%90%88AI/">速合AI</a>
+  </div>
+
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 class="p-name article-title" itemprop="headline name">
+      Anthropic Claude 模型家族全解析
+    </h1>
+  
+
+      </header>
+    
+    <div class="e-content article-entry" itemprop="articleBody">
+      
+        <p>Claude 是 Anthropic 公司出的 AI。Claude Code、Claude Desktop 背后用的都是它。</p>
+<p>Claude 不是只有一个模型，而是一家子：Haiku、Sonnet、Opus、Fable 四个档位。越往后越聪明，也越贵、越慢。</p>
+<p>先说结论：不知道选哪个，就选 Opus。</p>
+<p>本文信息截至 2026 年 12 月。模型更新很快，实际能用哪些，以 CC Switch 里“获取模型列表”显示的为准。</p>
+<h2 id="一、先看懂名字"><a href="#一、先看懂名字" class="headerlink" title="一、先看懂名字"></a>一、先看懂名字</h2><p>模型的名字由两部分组成，比如“Claude Opus 5.5”：</p>
+<ul>
+<li><strong>Opus</strong> 是档位，表示这个模型有多聪明</li>
+<li><strong>5.5</strong> 是版本号，数字越大越新</li>
+</ul>
+<p>档位可以当成奶茶的杯型来记：</p>
+<table>
+<thead>
+<tr>
+<th>档位</th>
+<th>相当于</th>
+<th>一句话</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Haiku</td>
+<td>小杯</td>
+<td>最快最便宜，干简单的活</td>
+</tr>
+<tr>
+<td>Sonnet</td>
+<td>中杯</td>
+<td>速度和聪明程度比较均衡</td>
+</tr>
+<tr>
+<td>Opus</td>
+<td>大杯</td>
+<td>主力，复杂的活交给它</td>
+</tr>
+<tr>
+<td>Fable</td>
+<td>超大杯</td>
+<td>最聪明，专门啃最难的任务</td>
+</tr>
+</tbody></table>
+<p>注意：四个档位的版本号不是一起更新的。现在最新的是 Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5。Fable 的数字小一点，不代表它落后。版本号只在同一个档位里比才有意义。</p>
+<h2 id="二、现在的四个模型"><a href="#二、现在的四个模型" class="headerlink" title="二、现在的四个模型"></a>二、现在的四个模型</h2><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>聪明程度</th>
+<th>速度</th>
+<th>输入价格</th>
+<th>输出价格</th>
+<th>适合做什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Fable 5.2</td>
+<td>最强</td>
+<td>最慢</td>
+<td>$8</td>
+<td>$40</td>
+<td>最难的问题、需要连续干很久的大任务</td>
+</tr>
+<tr>
+<td>Opus 5.5</td>
+<td>很强</td>
+<td>中等</td>
+<td>$4</td>
+<td>$20</td>
+<td>写代码、改项目、复杂分析</td>
+</tr>
+<tr>
+<td>Sonnet 5.5</td>
+<td>较强</td>
+<td>较快</td>
+<td>$2</td>
+<td>$10</td>
+<td>写文章、做方案、日常办公</td>
+</tr>
+<tr>
+<td>Haiku 5.5</td>
+<td>够用</td>
+<td>最快</td>
+<td>$0.10</td>
+<td>$0.50</td>
+<td>聊天、翻译、总结、简单问答</td>
+</tr>
+</tbody></table>
+<p>几点说明：</p>
+<ul>
+<li>价格是官方价，单位是“美元 &#x2F; 每 100 万 token”。token 是什么，后面第四节会讲</li>
+<li>四个模型一次都能读 100 万 token 的内容，几十万字的资料可以直接丢给它；一次最多能写 12.8 万 token</li>
+<li>Haiku 5.5 的低价只在单次输入不超过 10 万 token 时有效，超过后按 $0.50 &#x2F; $2.50 计费</li>
+</ul>
+<h2 id="三、怎么选"><a href="#三、怎么选" class="headerlink" title="三、怎么选"></a>三、怎么选</h2><p>按你要做的事来挑：</p>
+<table>
+<thead>
+<tr>
+<th>你要做的事</th>
+<th>选哪个</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>聊天、翻译、总结一段话、改错别字</td>
+<td>Haiku 5.5</td>
+</tr>
+<tr>
+<td>写文章、写邮件、做方案、整理表格</td>
+<td>Sonnet 5.5</td>
+</tr>
+<tr>
+<td>写代码、查 bug、用 Claude Code 改项目</td>
+<td>Opus 5.5</td>
+</tr>
+<tr>
+<td>Opus 试了几次都搞不定，或者任务又大又复杂</td>
+<td>Fable 5.2</td>
+</tr>
+</tbody></table>
+<p>想省钱的话，记住一个办法：先用便宜的，结果不满意再往上升一档。大部分事情用不到最贵的那个。</p>
+<h2 id="四、价格怎么算"><a href="#四、价格怎么算" class="headerlink" title="四、价格怎么算"></a>四、价格怎么算</h2><p>AI 不按“次”收费，按 token 收费。token 是 AI 计算字数的单位，粗略地说，一个汉字大约算 1 到 2 个 token。</p>
+<p>费用分两部分：</p>
+<ul>
+<li><strong>输入</strong>：你发给它的内容，包括它读的文件，以及这次对话里之前的聊天记录</li>
+<li><strong>输出</strong>：它回复你的内容</li>
+</ul>
+<p>输出比输入贵 5 倍。</p>
+<p>举个例子，用 Opus 5.5 问一个问题，输入 2000 token，输出 1000 token：</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">输入：2000 ÷ 1000000 × 4  = 0.008 美元</span><br><span class="line">输出：1000 ÷ 1000000 × 20 = 0.02  美元</span><br><span class="line">合计：0.028 美元，不到 3 美分</span><br></pre></td></tr></table></figure>
+
+<p>两个省钱的小技巧：</p>
+<ul>
+<li>对话越长，每次带上的聊天记录越多，输入就越贵。换新话题时开一个新对话，在 Claude Code 里输入 <code>/clear</code> 即可</li>
+<li>不要一上来就把整个文件夹丢给它，需要哪个文件再让它读哪个</li>
+</ul>
+<p>以上是官方价。实际扣费以 <a target="_blank" rel="noopener" href="https://suhub.work/">https://suhub.work</a> 站内显示为准。</p>
+<h2 id="五、老型号还能用吗"><a href="#五、老型号还能用吗" class="headerlink" title="五、老型号还能用吗"></a>五、老型号还能用吗</h2><p>能用，但没必要。新款更聪明，价格还更低或者一样：</p>
+<table>
+<thead>
+<tr>
+<th>老型号</th>
+<th>官方价（输入 &#x2F; 输出）</th>
+<th>现在用哪个代替</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Fable 5、Fable 5.1</td>
+<td>$10 &#x2F; $50</td>
+<td>Fable 5.2</td>
+</tr>
+<tr>
+<td>Opus 5</td>
+<td>$5 &#x2F; $25</td>
+<td>Opus 5.5</td>
+</tr>
+<tr>
+<td>Sonnet 5</td>
+<td>$2 &#x2F; $10</td>
+<td>Sonnet 5.5</td>
+</tr>
+<tr>
+<td>Haiku 4.5</td>
+<td>$1 &#x2F; $5</td>
+<td>Haiku 5.5</td>
+</tr>
+</tbody></table>
+<p>在模型列表里看到同一个档位有好几个版本时，选版本号最大的就行。</p>
+<h2 id="六、常见问题"><a href="#六、常见问题" class="headerlink" title="六、常见问题"></a>六、常见问题</h2><p><strong>版本号越大就越聪明吗</strong><br>同一个档位里是这样，跨档位不是。Haiku 5.5 的数字比 Fable 5.2 大，但 Fable 聪明得多。先看档位，再看版本号。</p>
+<p><strong>Fable 最强，为什么不全用它</strong><br>因为贵，也慢。它的价格是 Opus 的 2 倍、Haiku 的 80 倍。大部分事情 Opus 就能做好，用 Fable 是多花钱。</p>
+<p><strong>CC Switch 里 Sonnet、Opus、Fable、Haiku 四行怎么填</strong><br>每一行选对应档位里版本号最大的那个。不想区分的话，四行选同一个也可以。</p>
+<p><strong>怎么知道现在用的是哪个模型</strong><br>在 Claude Code 里输入 <code>/status</code> 可以查看，输入 <code>/model</code> 可以切换。Claude Desktop 看输入框右下角的模型名称。</p>
+<p><strong>提示模型不可用</strong><br>说明你的密钥所在分组里没有这个模型。回到 CC Switch 重新点“获取模型列表”，从列表里选一个。</p>
+
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://milan-qiu.github.io/%E9%80%9F%E5%90%88AI/claude_models/" data-id="cuidRhG7f9r7UcHWgbsxZmQ0J" data-title="Anthropic Claude 模型家族全解析" class="article-share-link"><span class="fa fa-share">分享</span></a>
+      
+      
+      
+    </footer>
+  </div>
+  
+    
+<nav id="article-nav">
+  
+  
+    <a href="/%E9%80%9F%E5%90%88AI/openai_models/" id="article-nav-older" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">后一篇</strong>
+      <div class="article-nav-title">OpenAI GPT 模型家族全解析</div>
+    </a>
+  
+</nav>
+
+  
+</article>
+
+
+</section>
+        
+          <aside id="sidebar">
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">分类</h3>
+    <div class="widget">
+      <ul class="category-list"><li class="category-list-item"><a class="category-list-link" href="/categories/%E5%85%AB%E5%AD%97%E6%81%8B/">八字恋</a></li><li class="category-list-item"><a class="category-list-link" href="/categories/%E7%B1%B3%E7%B2%92%E6%96%87%E6%A1%88/">米粒文案</a></li><li class="category-list-item"><a class="category-list-link" href="/categories/%E9%80%9F%E5%90%88AI/">速合AI</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+
+  
+    
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">归档</h3>
+    <div class="widget">
+      <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/12/">十二月 2026</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/11/">十一月 2026</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">最新文章</h3>
+    <div class="widget">
+      <ul>
+        
+          <li>
+            <a href="/%E9%80%9F%E5%90%88AI/claude_models/">Anthropic Claude 模型家族全解析</a>
+          </li>
+        
+          <li>
+            <a href="/%E9%80%9F%E5%90%88AI/openai_models/">OpenAI GPT 模型家族全解析</a>
+          </li>
+        
+          <li>
+            <a href="/%E7%B1%B3%E7%B2%92%E6%96%87%E6%A1%88/mili_pay_agreement/">米粒文案-支付协议</a>
+          </li>
+        
+          <li>
+            <a href="/%E7%B1%B3%E7%B2%92%E6%96%87%E6%A1%88/mili_privacy_policy/">米粒文案-隐私政策</a>
+          </li>
+        
+          <li>
+            <a href="/%E7%B1%B3%E7%B2%92%E6%96%87%E6%A1%88/mili_children/">米粒文案-儿童隐私保护声明</a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+
+  
+</aside>
+        
+      </div>
+      <!-- <footer id="footer">
+  
+  <div class="outer">
+    <div id="footer-info" class="inner">
+      
+      &copy; 2026 Milan<br>
+      Powered by <a href="https://hexo.io/" target="_blank">Hexo</a>
+    </div>
+  </div>
+</footer> -->
+    </div>
+    <nav id="mobile-nav">
+  
+    <a href="/" class="mobile-nav-link">Home</a>
+  
+    <a href="/archives" class="mobile-nav-link">Archives</a>
+  
+</nav>
+    
+
+
+<script src="/js/jquery-3.6.4.min.js"></script>
+
+
+
+  
+<script src="/fancybox/jquery.fancybox.min.js"></script>
+
+
+
+
+<script src="/js/script.js"></script>
+
+
+
+
+
+  </div>
+</body>
+</html>
